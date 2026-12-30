@@ -4,7 +4,7 @@ This console application parses a GitHub Metered Billing report and provides a s
 
 ## Installation
 
-To use this application, you need [.NET 10](https://dotnet.microsoft.com/download) and optionally Docker installed on your machine.
+To use this application, you need [.NET 11](https://dotnet.microsoft.com/download) and optionally Docker installed on your machine.
 
 ## Usage
 
